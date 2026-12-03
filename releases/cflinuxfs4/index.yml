@@ -729,6 +729,8 @@ builds:
     version: 1.24.0
   f229d6a5-16a0-4244-49c3-40903351be45:
     version: 1.304.0
+  f373787c-df3a-4261-7eaf-6b67f915b786:
+    version: 1.340.0
   f3b01883-fdc6-41e5-4515-696347598f94:
     version: 1.15.0
   f3ed5b2f-d41c-4760-40a9-a1b7442fdb7c:
